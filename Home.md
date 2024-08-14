@@ -1,4 +1,4 @@
-# Welcome to the Micro-bit_Snake_Game wiki!
+# Welcome to the Micro:bit Snake Game wiki!
 
 ## Introduction
 
