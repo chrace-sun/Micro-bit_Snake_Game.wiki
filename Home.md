@@ -12,7 +12,7 @@ Button B: Turn right relative to the snake's heading
 
 ## Gameplay
 
-The snake grows by exactly 1 unit, each time it consumes an apple, therefore the highest score is a 25 on a 5x5 LED matrix.
+The snake grows by exactly 1 unit,each time it consumes an apple, therefore the highest score is a 25 on a 5x5 LED matrix.
 
 The snake dies if it runs into itself or the screen border.
 
